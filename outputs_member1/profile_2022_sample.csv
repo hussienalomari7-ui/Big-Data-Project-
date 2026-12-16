@@ -1,0 +1,34 @@
+column,missing,missing_percent,unique_values
+Hospital Service Area,511,0.26,8
+Hospital County,511,0.26,52
+Operating Certificate Number,565,0.28,134
+Permanent Facility Id,511,0.26,166
+Facility Name,0,0.0,166
+Age Group,0,0.0,5
+Zip Code - 3 digits,4216,2.11,50
+Gender,0,0.0,3
+Race,0,0.0,4
+Ethnicity,0,0.0,4
+Length of Stay,0,0.0,120
+Type of Admission,0,0.0,6
+Patient Disposition,0,0.0,19
+Discharge Year,0,0.0,1
+CCSR Diagnosis Code,0,0.0,454
+CCSR Diagnosis Description,0,0.0,454
+CCSR Procedure Code,46525,23.26,316
+CCSR Procedure Description,46525,23.26,316
+APR DRG Code,0,0.0,334
+APR DRG Description,0,0.0,334
+APR MDC Code,0,0.0,26
+APR MDC Description,0,0.0,26
+APR Severity of Illness Code,0,0.0,5
+APR Severity of Illness Description,91,0.05,4
+APR Risk of Mortality,91,0.05,4
+APR Medical Surgical Description,0,0.0,3
+Payment Typology 1,0,0.0,9
+Payment Typology 2,111666,55.83,9
+Payment Typology 3,173153,86.58,9
+Birth Weight,179713,89.86,64
+Emergency Department Indicator,0,0.0,2
+Total Charges,0,0.0,193937
+Total Costs,0,0.0,190963
