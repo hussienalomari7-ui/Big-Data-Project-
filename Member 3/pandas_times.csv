@@ -1,3 +1,0 @@
-tool,sample,run 1,run 2,run 3,median,fastest,slowest
-pandas,100k,0.175,0.179,0.178,0.178,0.175,0.179
-pandas,1m,1.822,1.883,1.882,1.882,1.822,1.883
